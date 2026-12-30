@@ -96,11 +96,32 @@ export default {
       }
 
       const fields = [
-        "source", "source_listing_id", "title", "url", "neighborhood",
-        "property_type", "transaction_type", "price", "deposit", "rent",
-        "area", "rooms", "floor", "year_built", "advertiser_type",
-        "phone", "published_at"
-      ];
+  "source",
+  "source_listing_id",
+  "title",
+  "url",
+  "property_type",
+  "transaction_type",
+  "neighborhood",
+  "area",
+  "rooms",
+  "floor",
+  "units_per_floor",
+  "price",
+  "deposit",
+  "rent",
+  "built_year",
+  "advertiser_type",
+  "phone",
+  "agency",
+  "parking_type",
+  "deed_type",
+  "features_json",
+  "latitude",
+  "longitude",
+  "published_at",
+  "last_seen_at"
+];
       const values = fields.map((field) => body[field] ?? null);
       const placeholders = fields.map(() => "?").join(", ");
 

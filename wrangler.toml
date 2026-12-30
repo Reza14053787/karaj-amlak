@@ -1,5 +1,5 @@
 name = "karaj-amlak-api"
-main = "src/index.ts"
+main = "index.ts"
 compatibility_date = "2026-12-28"
 
 [[d1_databases]]

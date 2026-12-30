@@ -5,4 +5,4 @@ compatibility_date = "2026-12-28"
 [[d1_databases]]
 binding = "DB"
 database_name = "karaj-amlak-db"
-database_id = "PASTE_YOUR_D1_DATABASE_ID_HERE"
+database_id = "8ee47fc8-9092-44fc-ae8c-3181ee204e9c"
